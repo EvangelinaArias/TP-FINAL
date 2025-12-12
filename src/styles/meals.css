@@ -1,0 +1,33 @@
+.diet-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 18px;
+}
+.diet-card {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+}
+.diet-card img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  display: block;
+}
+.diet-card h4 {
+  padding: 12px;
+  margin: 0;
+  font-size: 1rem;
+}
+.diet-card .assign-btn {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  background: #00c896;
+  color: #fff;
+  border: none;
+  border-radius: 0 0 12px 12px;
+  font-weight: 700;
+  cursor: pointer;
+}

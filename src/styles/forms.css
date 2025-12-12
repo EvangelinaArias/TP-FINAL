@@ -1,0 +1,85 @@
+/* ============ CONTENEDOR GENERAL ============ */
+.form-container {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* ============ TITULOS ============ */
+.form-title {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #333;
+  text-align: center;
+}
+
+/* ============ LABELS ============ */
+label {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #444;
+  margin-bottom: 4px;
+  display: block;
+}
+
+/* ============ INPUTS (texto y número) ============ */
+input,
+select {
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  background: #fafafa;
+  transition: 0.2s ease;
+}
+
+input:focus,
+select:focus {
+  border-color: #0077cc;
+  background: #fff;
+  outline: none;
+  box-shadow: 0 0 4px rgba(0, 119, 204, 0.4);
+}
+
+/* ============ REMOVE ARROWS DE NUMBER ============ */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* ============ BOTÓN ============ */
+.btn-submit {
+  margin-top: 10px;
+  padding: 12px;
+  background: #0077cc;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.btn-submit:hover {
+  background: #005fa3;
+}
+
+/* ============ RESPONSIVE ============ */
+@media (max-width: 600px) {
+  .form-container {
+    margin: 20px;
+    padding: 20px;
+  }
+
+  .form-title {
+    font-size: 1.4rem;
+  }
+}
